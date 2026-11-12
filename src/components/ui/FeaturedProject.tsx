@@ -107,7 +107,7 @@ export default function FeaturedProject({ projects }: { projects: ProjectEntry[]
                 expanded ? 'rounded-t-2xl bg-navy/90 backdrop-blur-sm' : ''
               }`}
             >
-              <h3 className="font-serif text-xl font-bold text-slate-lightest">{project.title}</h3>
+              <h3 className="font-sans text-xl font-bold text-slate-lightest">{project.title}</h3>
               <p
                 ref={descRef}
                 className={`mx-auto mt-2 max-w-xl text-sm text-slate-light ${expanded ? '' : 'line-clamp-2 sm:line-clamp-none'}`}

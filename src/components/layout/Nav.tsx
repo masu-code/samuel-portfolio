@@ -15,7 +15,7 @@ export default function Nav({ activeHref }: { activeHref?: string }) {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-navy-lightest/60 bg-navy/90 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="#home" className="font-serif text-lg font-bold text-slate-lightest">
+        <a href="#home" className="font-sans text-lg font-bold text-slate-lightest">
           {site.name}
         </a>
 

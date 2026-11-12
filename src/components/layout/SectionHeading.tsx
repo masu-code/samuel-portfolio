@@ -7,7 +7,7 @@ export default function SectionHeading({
 }) {
   return (
     <div className="mb-10 flex items-center gap-6">
-      <h2 className="whitespace-nowrap font-serif text-2xl font-bold text-slate-lightest sm:text-3xl">
+      <h2 className="whitespace-nowrap font-sans text-2xl font-bold text-slate-lightest sm:text-[2rem]">
         <span className="text-mint">/</span> {title}
       </h2>
       <span className="h-px flex-1 bg-navy-lightest" />

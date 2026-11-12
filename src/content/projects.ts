@@ -36,9 +36,11 @@ const regaladoGroup: ProjectEntry = {
 const teleVault: ProjectEntry = {
   title: 'TeleVault',
   description:
-    'A personal gallery and file manager that uses Telegram as its storage backend. It organizes photos, videos, and files already in Telegram into albums, with in-app preview. Built for Android and Windows.',
+    'A Flutter photo gallery and file manager that uses your own Telegram Saved Messages as the cloud. Custom MTProto client with native AES-IGE/CTR and SHA-256 over FFI (about 380x faster than pure Dart on the phone), heavy work in Dart isolates, ThumbHash previews, a JSON index stored in Telegram, and Google Photos-style background backup. Open source, v0.9.0 beta for Android (also builds for Windows).',
   image: '/images/projects/televault.png',
-  tags: ['Flutter', 'Dart'],
+  githubUrl: 'https://github.com/masu-code/tele-vault',
+  liveUrl: 'https://masu-code.github.io/tele-vault/',
+  tags: ['Flutter', 'Dart', 'MTProto', 'FFI'],
   orientation: 'portrait',
 }
 

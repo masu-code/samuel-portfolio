@@ -18,7 +18,7 @@ export default function ImageWithFallback({
   if (failed) {
     return (
       <div
-        className={`flex items-center justify-center bg-navy-light font-serif text-sm text-slate ${className}`}
+        className={`flex items-center justify-center bg-navy-light font-sans text-sm text-slate ${className}`}
       >
         imagen pendiente
       </div>

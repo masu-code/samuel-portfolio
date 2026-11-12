@@ -21,7 +21,7 @@ export default function Hero() {
         </div>
 
         <div className="order-1 md:order-2">
-          <h1 className="font-serif text-4xl font-bold text-slate-lightest sm:text-5xl">
+          <h1 className="font-sans text-4xl font-bold text-slate-lightest sm:text-[2.5rem]">
             <TypewriterRich
               segments={[
                 { text: 'hi, ' },

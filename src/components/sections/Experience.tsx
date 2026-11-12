@@ -9,7 +9,7 @@ export default function Experience() {
     label: entry.company,
     content: (
       <div>
-        <h3 className="text-lg font-medium text-slate-lightest">
+        <h3 className="text-[22px] font-bold text-slate-lightest">
           {entry.role} @{' '}
           {entry.url ? (
             <a href={entry.url} target="_blank" rel="noreferrer" className="text-mint hover:underline">
@@ -19,8 +19,8 @@ export default function Experience() {
             <span className="text-mint">{entry.company}</span>
           )}
         </h3>
-        <p className="mt-1 font-mono text-xs uppercase tracking-wide text-slate">{entry.dateRange}</p>
-        <ul className="mt-4 space-y-3 text-slate">
+        <p className="mt-1 text-sm text-slate">{entry.dateRange}</p>
+        <ul className="mt-4 space-y-3 text-lg text-slate">
           {entry.bullets.map((bullet, i) => (
             <li key={i} className="flex gap-2">
               <span className="mt-1 shrink-0 text-mint">▹</span>

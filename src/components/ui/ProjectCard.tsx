@@ -54,7 +54,7 @@ export default function ProjectCard({ project }: { project: ProjectEntry }) {
           )}
         </div>
       </div>
-      <h3 className="mt-4 font-serif text-lg font-bold text-slate-lightest">{project.title}</h3>
+      <h3 className="mt-4 font-sans text-lg font-bold text-slate-lightest">{project.title}</h3>
       <p className="mt-2 flex-1 text-sm text-slate">{project.description}</p>
       <p className="mt-4 text-xs text-slate-light">{project.tags.join(', ')}</p>
     </div>
