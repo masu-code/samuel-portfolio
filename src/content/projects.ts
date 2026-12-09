@@ -36,10 +36,9 @@ const regaladoGroup: ProjectEntry = {
 const teleVault: ProjectEntry = {
   title: 'TeleVault',
   description:
-    'A Flutter photo gallery and file manager that uses your own Telegram Saved Messages as the cloud, with background backup. Open source, v0.9.0 beta for Android.',
+    'A Flutter photo gallery and file manager that uses your own Telegram Saved Messages as the cloud, with background backup. Free beta for Android.',
   image: '/images/projects/televault.png',
-  githubUrl: 'https://github.com/masu-code/tele-vault',
-  liveUrl: 'https://masu-code.github.io/tele-vault/',
+  liveUrl: '/televault/',
   tags: ['Flutter', 'Dart', 'MTProto', 'FFI'],
   orientation: 'portrait',
 }

@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/televault", "destination": "/televault/", "permanent": true },
+    { "source": "/televault/download/arm64", "destination": "https://aovzolflnaq55tre.public.blob.vercel-storage.com/televault/latest/TeleVault-arm64-v8a.apk", "permanent": false },
+    { "source": "/televault/download/armeabi-v7a", "destination": "https://aovzolflnaq55tre.public.blob.vercel-storage.com/televault/latest/TeleVault-armeabi-v7a.apk", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/televault/latest.json", "destination": "https://aovzolflnaq55tre.public.blob.vercel-storage.com/televault/latest.json" },
+    { "source": "/televault/downloads.html", "destination": "https://aovzolflnaq55tre.public.blob.vercel-storage.com/televault/index.html" }
+  ]
+}
